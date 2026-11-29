@@ -5,17 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The AQ</title>
 
-    <!-- Google Search SEO -->
-    <meta name="description" content="This is a website that is built by a student.">
+    <!-- Google Search Description (Sirf Yahi Line Dikhane ke Liye) -->
+    <meta name="description" content="THE AQ IS AN APP THAT IS TOTALLY MADE BY A STUDENT NAMED AS MOHAMMAD ASJAD QAMAR">
     <meta property="og:site_name" content="The AQ">
     <meta property="og:title" content="The AQ">
-    <meta property="og:description" content="This is a website that is built by a student.">
+    <meta property="og:description" content="THE AQ IS AN APP THAT IS TOTALLY MADE BY A STUDENT NAMED AS MOHAMMAD ASJAD QAMAR">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://asjadqamar.github.io/the-aq-website/">
     <meta property="og:image" content="https://asjadqamar.github.io/the-aq-website/mylogo.png">
 
-    <!-- Website Logo -->
-    <link rel="icon" type="image/png" href="https://asjadqamar.github.io/the-aq-website/mylogo.png">
+    <!-- Website Logo (Browser Tab & Google Search Icon) -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://asjadqamar.github.io/the-aq-website/mylogo.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="https://asjadqamar.github.io/the-aq-website/mylogo.png">
+    <link rel="shortcut icon" type="image/png" href="https://asjadqamar.github.io/the-aq-website/mylogo.png">
     <link rel="apple-touch-icon" href="https://asjadqamar.github.io/the-aq-website/mylogo.png">
 
     <!-- Site Name Schema -->
@@ -37,7 +39,7 @@
 
         html, body {
             width: 100%;
-            min-height: 100vh;
+            height: 100%;
             min-height: 100dvh;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f3f6fb;
@@ -46,27 +48,26 @@
 
         .page-wrapper {
             width: 100%;
-            min-height: 100vh;
             min-height: 100dvh;
             display: flex;
             flex-direction: column;
-            gap: 16px;
-            padding: 16px;
+            gap: 14px;
+            padding: 14px;
         }
 
-        /* Top Box: Welcome */
+        /* 1. Top Box: Welcome */
         .welcome-box {
             width: 100%;
             background-color: #ffffff;
             border: 1px solid #dbe4f0;
             border-radius: 14px;
-            padding: 20px 16px;
+            padding: 18px 14px;
             text-align: center;
             box-shadow: 0 2px 8px #e2e8f0;
         }
 
         .welcome-box h1 {
-            font-size: clamp(1.25rem, 4.5vw, 2.3rem);
+            font-size: clamp(1.2rem, 4.4vw, 2.2rem);
             font-weight: 700;
             letter-spacing: 2px;
             color: #0f172a;
@@ -74,14 +75,34 @@
             white-space: nowrap;
         }
 
-        /* Middle Full-Screen Box: Download Section */
+        /* 2. Welcome ke Theek Niche Logo */
+        .logo-section {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2px 0;
+        }
+
+        .site-logo {
+            width: clamp(76px, 13vh, 108px);
+            height: clamp(76px, 13vh, 108px);
+            object-fit: cover;
+            border-radius: 22px;
+            border: 2px solid #dbe4f0;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px #e2e8f0;
+            display: block;
+        }
+
+        /* 3. Middle Full-Screen Box: Download Section */
         .download-box {
             flex: 1;
             width: 100%;
             background-color: #ffffff;
             border: 1px solid #dbe4f0;
             border-radius: 16px;
-            padding: 36px 20px;
+            padding: 28px 18px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -91,10 +112,10 @@
         }
 
         .download-box h2 {
-            font-size: clamp(1.35rem, 4vw, 2.4rem);
+            font-size: clamp(1.3rem, 3.8vw, 2.3rem);
             font-weight: 600;
             color: #1e293b;
-            margin-bottom: 28px;
+            margin-bottom: 24px;
             letter-spacing: 0.3px;
         }
 
@@ -103,7 +124,7 @@
             align-items: center;
             justify-content: center;
             gap: 14px;
-            padding: 16px 34px;
+            padding: 15px 32px;
             background-color: #eaf2ff;
             border: 1.5px solid #bfd7ff;
             border-radius: 12px;
@@ -149,19 +170,19 @@
             color: #475569;
         }
 
-        /* Bottom Box: Target Line */
+        /* 4. Bottom Box: Target Line */
         .footer-box {
             width: 100%;
             background-color: #ffffff;
             border: 1px solid #dbe4f0;
             border-radius: 14px;
-            padding: 18px 16px;
+            padding: 16px 14px;
             text-align: center;
             box-shadow: 0 2px 8px #e2e8f0;
         }
 
         .footer-box p {
-            font-size: clamp(0.98rem, 3vw, 1.25rem);
+            font-size: clamp(0.95rem, 3vw, 1.2rem);
             font-weight: 600;
             color: #334155;
             letter-spacing: 0.4px;
@@ -169,14 +190,22 @@
 
         @media (max-width: 500px) {
             .page-wrapper {
-                gap: 12px;
-                padding: 12px;
+                gap: 10px;
+                padding: 10px;
             }
             .welcome-box {
-                padding: 16px 10px;
+                padding: 14px 10px;
+            }
+            .site-logo {
+                width: 78px;
+                height: 78px;
+                border-radius: 18px;
+            }
+            .download-box {
+                padding: 20px 14px;
             }
             .download-btn {
-                padding: 14px 26px;
+                padding: 13px 24px;
             }
             .footer-box {
                 padding: 14px 10px;
@@ -187,11 +216,15 @@
 <body>
 
     <div class="page-wrapper">
-        <header class="welcome-box">
+        <header class="welcome-box" data-nosnippet>
             <h1>WELCOME TO THE AQ</h1>
         </header>
 
-        <main class="download-box">
+        <div class="logo-section" data-nosnippet>
+            <img src="mylogo.png" alt="The AQ Logo" class="site-logo">
+        </div>
+
+        <main class="download-box" data-nosnippet>
             <h2>Download My App The AQ</h2>
             <a href="The%20AQ.apk" download="The AQ.apk" class="download-btn">
                 <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -206,7 +239,7 @@
             </a>
         </main>
 
-        <footer class="footer-box">
+        <footer class="footer-box" data-nosnippet>
             <p>Our Target is Your Happiness</p>
         </footer>
     </div>
