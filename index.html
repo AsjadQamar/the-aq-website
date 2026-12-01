@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The AQ</title>
+    <title>The AQ App - Official Download | Mohammad Asjad Qamar</title>
 
-    <!-- Google Search Description -->
-    <meta name="description" content="THE AQ IS AN APP THAT IS TOTALLY MADE BY A STUDENT NAMED AS MOHAMMAD ASJAD QAMAR. THIS IS THE WEBSITE FOR THE APP &quot;THE AQ&quot;.">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Download The AQ Android APK for free. Official website for The AQ app, built by student developer Mohammad Asjad Qamar. Simple installation guide included.">
+    <meta name="author" content="Mohammad Asjad Qamar">
     <meta property="og:site_name" content="The AQ">
-    <meta property="og:title" content="The AQ">
-    <meta property="og:description" content="THE AQ IS AN APP THAT IS TOTALLY MADE BY A STUDENT NAMED AS MOHAMMAD ASJAD QAMAR. THIS IS THE WEBSITE FOR THE APP &quot;THE AQ&quot;.">
+    <meta property="og:title" content="The AQ App - Official Download">
+    <meta property="og:description" content="Download The AQ Android APK for free. Official website for The AQ app, created by student developer Mohammad Asjad Qamar.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="mylogo.png">
 
@@ -19,12 +20,31 @@
     <link rel="shortcut icon" type="image/png" href="mylogo.png">
     <link rel="apple-touch-icon" href="mylogo.png">
 
-    <!-- Site Name Schema -->
+    <!-- Structured Data for Google Search -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "The AQ"
+      "name": "The AQ",
+      "alternateName": "The AQ App"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "The AQ",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "UtilitiesApplication",
+      "author": {
+        "@type": "Person",
+        "name": "Mohammad Asjad Qamar"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
     }
     </script>
 
@@ -37,35 +57,40 @@
 
         html, body {
             width: 100%;
-            height: 100%;
-            min-height: 100dvh;
+            min-height: 100vh;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f3f6fb;
             color: #1e293b;
+            line-height: 1.6;
         }
 
         .page-wrapper {
             width: 100%;
-            min-height: 100dvh;
+            max-width: 820px;
+            margin: 0 auto;
             display: flex;
             flex-direction: column;
-            gap: 14px;
-            padding: 14px;
+            gap: 16px;
+            padding: 16px;
+        }
+
+        /* Common Clean Card Style */
+        .card-box {
+            width: 100%;
+            background-color: #ffffff;
+            border: 1px solid #dbe4f0;
+            border-radius: 16px;
+            box-shadow: 0 2px 10px #e2e8f0;
         }
 
         /* 1. Top Box: Welcome */
         .welcome-box {
-            width: 100%;
-            background-color: #ffffff;
-            border: 1px solid #dbe4f0;
-            border-radius: 14px;
             padding: 18px 14px;
             text-align: center;
-            box-shadow: 0 2px 8px #e2e8f0;
         }
 
         .welcome-box h1 {
-            font-size: clamp(1.2rem, 4.4vw, 2.2rem);
+            font-size: clamp(1.2rem, 4.4vw, 2.1rem);
             font-weight: 700;
             letter-spacing: 2px;
             color: #0f172a;
@@ -79,12 +104,12 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 8px 0;
+            padding: 6px 0;
         }
 
         .site-logo {
-            width: clamp(128px, 19vh, 162px);
-            height: clamp(128px, 19vh, 162px);
+            width: clamp(132px, 20vh, 165px);
+            height: clamp(132px, 20vh, 165px);
             object-fit: contain;
             padding: 14px;
             border-radius: 24px;
@@ -94,28 +119,28 @@
             display: block;
         }
 
-        /* 3. Middle Full-Screen Box: Download Section */
+        /* 3. Main Download Section */
         .download-box {
-            flex: 1;
-            width: 100%;
-            background-color: #ffffff;
-            border: 1px solid #dbe4f0;
-            border-radius: 16px;
-            padding: 28px 18px;
+            padding: 36px 20px;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
             text-align: center;
-            box-shadow: 0 4px 16px #e2e8f0;
         }
 
         .download-box h2 {
-            font-size: clamp(1.3rem, 3.8vw, 2.3rem);
+            font-size: clamp(1.3rem, 3.8vw, 2rem);
             font-weight: 600;
-            color: #1e293b;
+            color: #0f172a;
+            margin-bottom: 10px;
+        }
+
+        .download-subtitle {
+            font-size: clamp(0.9rem, 2.5vw, 1.02rem);
+            color: #475569;
             margin-bottom: 24px;
-            letter-spacing: 0.3px;
+            max-width: 520px;
         }
 
         .download-btn {
@@ -123,7 +148,7 @@
             align-items: center;
             justify-content: center;
             gap: 14px;
-            padding: 15px 32px;
+            padding: 15px 34px;
             background-color: #eaf2ff;
             border: 1.5px solid #bfd7ff;
             border-radius: 12px;
@@ -158,30 +183,69 @@
         }
 
         .btn-main {
-            font-size: clamp(1rem, 2.8vw, 1.2rem);
+            font-size: clamp(1rem, 2.8vw, 1.18rem);
             font-weight: 700;
             color: #1e3a8a;
         }
 
         .btn-file {
-            font-size: clamp(0.82rem, 2.2vw, 0.95rem);
+            font-size: clamp(0.82rem, 2.2vw, 0.94rem);
             font-weight: 500;
             color: #475569;
         }
 
-        /* 4. Bottom Box: Target Line */
+        .download-note {
+            margin-top: 14px;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+
+        /* 4. Info Sections (Features, Install, Developer) */
+        .info-section {
+            padding: 24px 22px;
+        }
+
+        .info-section h2 {
+            font-size: clamp(1.1rem, 3.2vw, 1.4rem);
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .info-section p {
+            font-size: 0.96rem;
+            color: #334155;
+            margin-bottom: 10px;
+        }
+
+        .info-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .clean-list {
+            padding-left: 20px;
+            color: #334155;
+            font-size: 0.96rem;
+        }
+
+        .clean-list li {
+            margin-bottom: 8px;
+        }
+
+        .clean-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 5. Bottom Box: Target Line */
         .footer-box {
-            width: 100%;
-            background-color: #ffffff;
-            border: 1px solid #dbe4f0;
-            border-radius: 14px;
-            padding: 16px 14px;
+            padding: 18px 14px;
             text-align: center;
-            box-shadow: 0 2px 8px #e2e8f0;
         }
 
         .footer-box p {
-            font-size: clamp(0.95rem, 3vw, 1.2rem);
+            font-size: clamp(0.95rem, 3vw, 1.18rem);
             font-weight: 600;
             color: #334155;
             letter-spacing: 0.4px;
@@ -189,14 +253,11 @@
 
         @media (max-width: 500px) {
             .page-wrapper {
-                gap: 10px;
-                padding: 10px;
+                gap: 12px;
+                padding: 12px;
             }
             .welcome-box {
                 padding: 14px 10px;
-            }
-            .logo-section {
-                padding: 6px 0;
             }
             .site-logo {
                 width: 132px;
@@ -205,30 +266,33 @@
                 border-radius: 22px;
             }
             .download-box {
-                padding: 20px 14px;
+                padding: 28px 16px;
             }
             .download-btn {
-                padding: 13px 24px;
+                padding: 13px 26px;
             }
-            .footer-box {
-                padding: 14px 10px;
+            .info-section {
+                padding: 18px 16px;
             }
         }
     </style>
 </head>
 <body>
 
-    <div class="page-wrapper" data-nosnippet>
-        <header class="welcome-box">
+    <div class="page-wrapper">
+        <header class="card-box welcome-box">
             <h1>WELCOME TO THE AQ</h1>
         </header>
 
         <div class="logo-section">
-            <img src="mylogo.png" alt="The AQ Logo" class="site-logo">
+            <img src="mylogo.png" alt="The AQ App Logo" class="site-logo">
         </div>
 
-        <main class="download-box">
-            <h2>Download My App The AQ</h2>
+        <main class="card-box download-box">
+            <h2>Download The AQ App for Android</h2>
+            <p class="download-subtitle">
+                Official free Android app download for The AQ. Safe, lightweight, and built from scratch.
+            </p>
             <a href="The%20AQ.apk" download="The AQ.apk" class="download-btn">
                 <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -240,9 +304,40 @@
                     <span class="btn-file">The AQ.apk</span>
                 </span>
             </a>
+            <p class="download-note">Free Android APK • Direct Official File</p>
         </main>
 
-        <footer class="footer-box">
+        <section class="card-box info-section">
+            <h2>About The AQ</h2>
+            <p>
+                This is the official website for The AQ Android app. It is designed to provide a clean, fast, and easy-to-use experience on mobile devices.
+            </p>
+            <ul class="clean-list">
+                <li><strong>Clean Interface:</strong> Simple and uncluttered design built for smooth everyday use.</li>
+                <li><strong>Lightweight APK:</strong> Fast download and smooth performance on Android phones.</li>
+                <li><strong>Free Direct Download:</strong> Get the official The AQ.apk directly without extra steps.</li>
+                <li><strong>Regular Improvements:</strong> Continuously updated with refinements and new features.</li>
+            </ul>
+        </section>
+
+        <section class="card-box info-section">
+            <h2>How to Install The AQ.apk</h2>
+            <ol class="clean-list">
+                <li>Tap the <strong>Download (The AQ.apk)</strong> button above to save the APK file to your Android device.</li>
+                <li>Open your phone's <strong>Downloads</strong> folder and tap on <strong>The AQ.apk</strong>.</li>
+                <li>If prompted, allow installation from your browser in Android settings (<strong>Install unknown apps</strong>).</li>
+                <li>Tap <strong>Install</strong> and wait a few seconds, then open <strong>The AQ</strong> app.</li>
+            </ol>
+        </section>
+
+        <section class="card-box info-section">
+            <h2>About the Developer</h2>
+            <p>
+                The AQ is an independent student developer project created completely from scratch by <strong>Mohammad Asjad Qamar</strong>. Both the Android application and this official website are built with a focus on simplicity, reliability, and continuous learning.
+            </p>
+        </section>
+
+        <footer class="card-box footer-box">
             <p>Our Target is Your Happiness</p>
         </footer>
     </div>
